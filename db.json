@@ -10,7 +10,7 @@
         "disponible": false, "icono": "🍓" },
         { "id": "5", "titulo": "Stardew Valley", "genero": "Simulación", "anio": 2016, "puntaje": 9.1,
         "disponible": true, "icono": "🌾" },
-        { "id": "6", "titulo": "Among Us", "genero": "Multijugador", "anio": 2018, "puntaje": 7.4,
+        { "id": "6", "titulo": "Amonsg Us", "genero": "Multijugador", "anio": 2018, "puntaje": 7.4,
         "disponible": true, "icono": "🚀" },
         { "id": "7", "titulo": "Rocket League", "genero": "Deportes", "anio": 2015, "puntaje": 8.2,
         "disponible": false, "icono": "⚽" },
